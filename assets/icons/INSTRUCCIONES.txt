@@ -1,0 +1,32 @@
+INSTRUCCIONES PARA CAMBIAR EL ICONO DE LA APP
+==============================================
+
+1. Coloca tu imagen del icono en esta carpeta con el nombre: app_icon.png
+
+2. Requisitos de la imagen:
+   - Formato: PNG (recomendado) o JPG
+   - Tamaño recomendado: 1024x1024 píxeles (cuadrada)
+   - Fondo: Preferiblemente transparente o con el color que desees
+   - La imagen debe ser cuadrada para que se vea bien en todas las plataformas
+
+3. Una vez que hayas colocado tu imagen como "app_icon.png" en esta carpeta,
+   ejecuta el siguiente comando en la terminal:
+
+   flutter pub get
+   flutter pub run flutter_launcher_icons
+
+4. Esto generará automáticamente todos los tamaños de icono necesarios para:
+   - Android (múltiples resoluciones)
+   - iOS (todos los tamaños requeridos)
+   - Web
+   - Windows
+
+5. Después de ejecutar el comando, reconstruye la app:
+   - flutter clean
+   - flutter pub get
+   - flutter run
+
+¡Listo! Tu nuevo icono estará en todas las plataformas.
+
+
+
